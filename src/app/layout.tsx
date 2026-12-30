@@ -16,7 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://scamchecker.vercel.app"),
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://scamchecker.vercel.app"
+  ),
   title: {
     default: "ScamChecker — Check first. Trust wisely.",
     template: "%s | ScamChecker",

@@ -461,7 +461,7 @@ export default function HomePage() {
                 </Button>
               </Link>
               <a
-                href="https://github.com/scamchecker/scamchecker"
+                href="https://github.com/harishkumar3243/Scam-Checker"
                 target="_blank"
                 rel="noopener noreferrer"
               >

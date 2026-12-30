@@ -88,7 +88,7 @@ export default function ContributePage() {
 
         <div>
           <a
-            href="https://github.com/scamchecker/scamchecker"
+            href="https://github.com/harishkumar3243/Scam-Checker"
             target="_blank"
             rel="noopener noreferrer"
           >

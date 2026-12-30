@@ -66,7 +66,7 @@ export function Navbar() {
             );
           })}
           <a
-            href="https://github.com/scamchecker/scamchecker"
+            href="https://github.com/harishkumar3243/Scam-Checker"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
@@ -147,7 +147,7 @@ export function Navbar() {
               );
             })}
             <a
-              href="https://github.com/scamchecker/scamchecker"
+              href="https://github.com/harishkumar3243/Scam-Checker"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground"
